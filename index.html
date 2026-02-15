@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+<body>
+<div class="container">
+    <div class="flex">
+        <div class="card budget">
+            <h3>Budget</h3>
+            <input id="budget-s" type="number" placeholder="Enter Your Budget"><br>
+            <button onclick="setbudget()">Set Budget</button>
+        </div>
+
+        <div class="card expense">
+            <h2>Expenses</h2>
+            <input id="expense-name" type="text" placeholder="Food">
+            <input id="expense-price" type="number" placeholder="500">
+            <button onclick="addexpense()">Check Amount</button> 
+
+        </div>
+
+    </div>
+    <div class="summary">
+        <div>Total Budget<br><span id="totalBudget">0</span></div>
+        <div>Expenses<br><span id="totalExpenses">0</span></div>
+        <div>Balance<br><span id="balance">0</span></div>
+    </div>
+
+     <div class="expense-details">
+    <p id="total-expense12">Total Expense</p>   
+    <p id="no-record">No record found</p>
+    <div id="expense-list"></div>
+</div>
+</div>    
+</body>
+</html>
